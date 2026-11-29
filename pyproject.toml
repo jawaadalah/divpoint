@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "divpoint"
+version = "1.0.0"
+description = "Find the first step where two agent runs diverged - deterministic JSONL transcript differ with cause classification. Single-file Python, stdlib only, no LLM, no API key."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "Apache-2.0" }
+keywords = ["cli", "ai-agents", "transcripts", "diff", "debugging", "verification", "developer-tools"]
+classifiers = [
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: Apache Software License",
+  "Programming Language :: Python :: 3",
+  "Topic :: Software Development :: Testing",
+]
+
+[project.urls]
+Homepage = "https://github.com/jawaadalah/divpoint"
+Repository = "https://github.com/jawaadalah/divpoint"
+
+[project.scripts]
+divpoint = "divpoint:main"
+
+[tool.setuptools]
+py-modules = ["divpoint", "selftest"]
